@@ -1,0 +1,104 @@
+color: null
+description: null
+fieldLayouts:
+  51c67283-7b1e-45a1-b513-fa69917bbca8:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-01-17T22:32:06+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 7cdae01b-e50f-4723-9161-39580fd40e7c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:33:46+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bd8d746e-b0fa-49d1-a417-fafe3a6ec1af # Main Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e8d08d5b-83db-4526-ae73-8607d812908d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:33:46+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 662c1d8a-bc56-4f62-a1ad-cbba0133ff37 # Ingredients
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: efc0f73b-7cc5-4cfc-9471-41bcfc23a1bd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:33:46+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 084f150a-2102-4277-ae82-b83bb33a371a # Body Content
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e009f0e4-038f-43c6-93e2-8c15edeabd71
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: a76ff3a3-1280-4e12-9971-14e442935abd
+        userCondition: null
+handle: recipes
+hasTitleField: true
+icon: null
+name: Recipes
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

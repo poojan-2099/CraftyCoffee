@@ -1,0 +1,121 @@
+color: null
+description: null
+fieldLayouts:
+  f6988f35-d017-4bf0-821b-358f59407bd1:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-01-17T21:43:57+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: d8b315ae-cd12-4377-a240-02d5e141c907
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:46:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bd8d746e-b0fa-49d1-a417-fafe3a6ec1af # Main Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 32e103af-cf4e-426c-a993-ffc936a12b46
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:46:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 084f150a-2102-4277-ae82-b83bb33a371a # Body Content
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a2db16de-e9d7-4b57-b639-bd3235b5bbcc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:46:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 84b31a1c-62e3-448d-a352-c1220166225d # Strength
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4162a605-832d-47d7-ba06-c3d72fb0c736
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:46:44+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: fb0861dd-52e7-4e01-ba09-b4cd4d06ebfb # Caffeine Content
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 688dbe6e-e73e-4810-b2a1-f073971845c6
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 2f23e95b-38e0-47a9-9a39-47ce0321a9bf
+        userCondition: null
+handle: coffee
+hasTitleField: true
+icon: null
+name: Coffee
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

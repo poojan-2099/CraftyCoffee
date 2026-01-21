@@ -1,0 +1,53 @@
+dateModified: 1768689431
+email:
+  fromEmail: admin@cc.test
+  fromName: 'crafty coffee'
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  publicImages:
+    hasUrls: true
+    name: 'Public Images'
+    settings:
+      path: '@webroot/images'
+    type: craft\fs\Local
+    url: '@web/images'
+meta:
+  __names__:
+    2bd13535-1c1e-4a03-af05-c5c746389353: Page # Page
+    3c0b2c5f-f6d6-4eaa-b467-6e90db44c029: Gallery # Gallery
+    6a2ea003-0f03-4af2-8a79-d5942132c84c: Home # Home
+    8d380079-b555-4c6a-808d-e285103ef98d: 'crafty coffee' # crafty coffee
+    30f2fbe9-55ba-4924-b3c8-7a4157335882: Coffees # Coffees
+    84b31a1c-62e3-448d-a352-c1220166225d: Strength # Strength
+    084f150a-2102-4277-ae82-b83bb33a371a: 'Body Content' # Body Content
+    97b45dc0-2c36-4749-8e22-8067678e9349: Simple # Simple
+    662c1d8a-bc56-4f62-a1ad-cbba0133ff37: Ingredients # Ingredients
+    08790692-7365-4c93-aa3a-0d3ddd765b91: Pages # Pages
+    a8267d10-ddfd-4102-8b9a-c8bc02b0ab3b: Recipes # Recipes
+    ab837116-e083-4168-aa00-fd3a6ae4e2fc: 'Public Schema' # Public Schema
+    b8053cd8-ef62-46b7-89e9-1f602a412135: Recipes # Recipes
+    bd8d746e-b0fa-49d1-a417-fafe3a6ec1af: 'Main Image' # Main Image
+    d1aee0cc-0a0b-46ae-9e85-9814aabd1f3d: Home # Home
+    df0892cc-20c3-4bcf-a256-99b87def03bc: 'crafty coffee' # crafty coffee
+    f9987949-a0a5-4d99-bcaa-8b6f89d48819: Coffee # Coffee
+    fb0861dd-52e7-4e01-ba09-b4cd4d06ebfb: 'Caffeine Content' # Caffeine Content
+    ff8495af-7832-42c7-b67a-8642e619bbdc: Images # Images
+plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0.0
+  feed-me:
+    edition: standard
+    enabled: true
+    schemaVersion: 5.14.0
+  redactor-tweaks:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+system:
+  edition: pro
+  live: true
+  name: 'crafty coffee'
+  schemaVersion: 5.8.0.3
+  timeZone: America/Los_Angeles

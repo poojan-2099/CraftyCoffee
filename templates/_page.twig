@@ -1,0 +1,67 @@
+{# templates/_page.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<style>
+    .page-header {
+        text-align: center;
+        padding: 4rem 0;
+        background-color: #f4f1ea; /* Slightly darker cream for contrast */
+        margin-bottom: 3rem;
+        border-radius: 12px;
+    }
+    .page-header h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        color: var(--color-accent);
+    }
+    
+    .page-content {
+        max-width: 800px;
+        margin: 0 auto;
+        font-size: 1.2rem;
+        color: #4a4a4a;
+    }
+
+    /* Make images inside the text look good */
+    .page-content img {
+        margin: 2rem 0;
+        border-radius: 8px;
+        width: 100%;
+        height: auto;
+    }
+    
+    /* Make the main image (if uploaded) huge and beautiful */
+    .feature-image img {
+        width: 100%;
+        max-height: 500px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 3rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+</style>
+
+<article>
+    {# 1. The Header #}
+    <div class="page-header">
+        <h1>{{ entry.title }}</h1>
+        <p style="color: #888; font-style: italic;">Est. 2026</p>
+    </div>
+
+    <div class="page-content">
+        {# 2. The Main Feature Image #}
+        {% set image = entry.mainImage.one() %}
+        {% if image %}
+            <div class="feature-image">
+                <img src="{{ image.url }}" alt="{{ entry.title }}">
+            </div>
+        {% endif %}
+
+        {# 3. The Text Content #}
+        <div class="rich-text">
+            {{ entry.bodyContent }}
+        </div>
+    </div>
+</article>
+{% endblock %}

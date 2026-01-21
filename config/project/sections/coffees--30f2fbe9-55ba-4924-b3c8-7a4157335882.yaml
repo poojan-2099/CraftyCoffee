@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: f9987949-a0a5-4d99-bcaa-8b6f89d48819 # Coffee
+handle: coffees
+maxAuthors: 1
+name: Coffees
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  df0892cc-20c3-4bcf-a256-99b87def03bc: # crafty coffee
+    enabledByDefault: true
+    hasUrls: true
+    template: coffees/_entry.twig
+    uriFormat: 'coffees/{slug}'
+type: channel

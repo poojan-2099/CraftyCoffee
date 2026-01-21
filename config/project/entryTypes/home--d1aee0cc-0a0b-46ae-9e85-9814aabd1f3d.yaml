@@ -1,0 +1,104 @@
+color: green
+description: null
+fieldLayouts:
+  67f8fb87-c7ec-46a1-a112-41890a9d848d:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-01-17T21:09:45+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: __blank__
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: a341182e-7de8-4341-92c9-bb15e2992fcd
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:13:29+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 084f150a-2102-4277-ae82-b83bb33a371a # Body Content
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c158c64e-01cf-4228-9b58-14520f9229ab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T21:13:29+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bd8d746e-b0fa-49d1-a417-fafe3a6ec1af # Main Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5f399f55-4c84-4713-8f08-33806b0a1025
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:20:25+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 3c0b2c5f-f6d6-4eaa-b467-6e90db44c029 # Gallery
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e5d8e8ad-36fa-4043-85e7-b0dcb73d10f2
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 025ae386-526c-4f7f-b172-b4fdbc1a735f
+        userCondition: null
+handle: home
+hasTitleField: true
+icon: house
+name: Home
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,32 @@
+{# templates/recipes/index.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<div style="text-align: center; padding: 4rem 0;">
+    <h1 style="font-size: 3rem; margin-bottom: 1rem;">Brew Guides & Recipes</h1>
+    <p style="color: #666; max-width: 600px; margin: 0 auto 3rem;">Master the art of coffee at home with our step-by-step guides.</p>
+
+    {% set allRecipes = craft.entries.section('recipes').all() %}
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;">
+        {% for recipe in allRecipes %}
+            <a href="{{ recipe.url }}" style="text-decoration: none; color: inherit; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.2s;">
+                {# Image #}
+                <div style="height: 200px; overflow: hidden;">
+                    {% set image = recipe.mainImage.one() %}
+                    {% if image %}
+                        <img src="{{ image.url }}" alt="{{ recipe.title }}" style="width: 100%; height: 100%; object-fit: cover;">
+                    {% else %}
+                        <div style="width:100%; height:100%; background:#ddd;"></div>
+                    {% endif %}
+                </div>
+                
+                <div style="padding: 1.5rem;">
+                    <h2 style="font-size: 1.5rem; margin: 0;">{{ recipe.title }}</h2>
+                    <span style="color: var(--color-primary); font-weight: bold; font-size: 0.9rem; margin-top: 0.5rem; display: block;">Read Guide →</span>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

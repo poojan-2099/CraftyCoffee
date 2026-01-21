@@ -1,0 +1,45 @@
+{# templates/recipes/_entry.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<article style="max-width: 800px; margin: 4rem auto; padding: 0 5%;">
+    
+    <header style="text-align: center; margin-bottom: 3rem;">
+        <span style="color: #888; text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;">Recipe</span>
+        <h1 style="font-size: 3.5rem; margin: 0.5rem 0;">{{ entry.title }}</h1>
+    </header>
+
+    {% set image = entry.mainImage.one() %}
+    {% if image %}
+        <img src="{{ image.url }}" alt="{{ entry.title }}" style="width: 100%; border-radius: 12px; margin-bottom: 4rem; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+    {% endif %}
+
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 4rem;">
+        
+        {# Sidebar: Ingredients #}
+        <aside>
+            <div style="background: #fff; padding: 2rem; border-radius: 12px; border: 1px solid #eee; position: sticky; top: 2rem;">
+                <h3 style="margin-top: 0; color: var(--color-primary);">Ingredients</h3>
+                <div style="font-size: 0.95rem; line-height: 1.6;">
+                    {{ entry.ingredients }}
+                </div>
+            </div>
+        </aside>
+
+        {# Main: Instructions #}
+        <div class="instructions" style="font-size: 1.15rem; line-height: 1.8;">
+            <h3 style="margin-top: 0;">Instructions</h3>
+            {{ entry.bodyContent }}
+        </div>
+
+    </div>
+
+    {# Mobile Fix for the grid #}
+    <style>
+        @media (max-width: 768px) {
+            article > div { grid-template-columns: 1fr !important; gap: 2rem !important; }
+        }
+    </style>
+
+</article>
+{% endblock %}

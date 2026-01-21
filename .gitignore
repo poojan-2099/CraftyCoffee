@@ -1,0 +1,39 @@
+# Environment
+/.env
+/.env.local
+/.env.*.local
+
+# Dependencies
+/vendor
+/node_modules
+
+# Craft CMS specific
+/storage/backups
+/storage/composer-backups
+/storage/config-backups
+/storage/config-deltas/*
+!/storage/config-deltas/.gitignore
+/storage/logs
+/storage/runtime
+/web/cpresources/*
+!/web/cpresources/.gitignore
+
+# IDE
+/.idea
+/.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build artifacts
+*.log
+*.cache

@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 2bd13535-1c1e-4a03-af05-c5c746389353 # Page
+handle: pages
+maxAuthors: 1
+name: Pages
+previewTargets:
+  -
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  df0892cc-20c3-4bcf-a256-99b87def03bc: # crafty coffee
+    enabledByDefault: true
+    hasUrls: true
+    template: _page.twig
+    uriFormat: '{slug}'
+structure:
+  maxLevels: null
+  uid: d55c9eec-1601-46e7-a11f-04213713b763
+type: structure

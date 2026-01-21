@@ -1,0 +1,87 @@
+color: null
+description: null
+fieldLayouts:
+  7aeca816-c851-46fe-8c08-2549a62f6180:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-01-17T22:00:12+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            includeInCards: false
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            providesThumbs: false
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 10d78a95-cfad-4b05-aaaa-ed20d27e1f52
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:01:57+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: 084f150a-2102-4277-ae82-b83bb33a371a # Body Content
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 96becb71-1884-4c68-ba2a-bcad05edde15
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-01-17T22:01:57+00:00'
+            editCondition: null
+            elementCondition: null
+            fieldUid: bd8d746e-b0fa-49d1-a417-fafe3a6ec1af # Main Image
+            handle: null
+            includeInCards: false
+            instructions: null
+            label: null
+            providesThumbs: false
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 617db0d2-6686-4d2c-8e09-5b580c84adbf
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: d8cdd3c9-1fb3-4b60-9b37-8f2489bdbfdc
+        userCondition: null
+handle: page
+hasTitleField: true
+icon: null
+name: Page
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

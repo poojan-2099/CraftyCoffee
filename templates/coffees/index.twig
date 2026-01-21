@@ -1,0 +1,33 @@
+{# templates/coffees/index.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<div class="container" style="padding: 4rem 0;">
+    <h1 style="text-align: center; margin-bottom: 3rem; font-size: 3rem;">Our Coffee Collection</h1>
+
+    {# Fetch all entries from the 'coffees' section #}
+    {% set allCoffees = craft.entries.section('coffees').all() %}
+
+    <div class="coffee-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;">
+        {% for coffee in allCoffees %}
+            <a href="{{ coffee.url }}" class="coffee-card" style="text-decoration: none; color: inherit; border: 1px solid #eee; border-radius: 12px; overflow: hidden; transition: transform 0.2s;">
+                {# Image #}
+                {% set image = coffee.mainImage.one() %}
+                {% if image %}
+                    <div style="height: 250px; overflow: hidden;">
+                        <img src="{{ image.url }}" alt="{{ coffee.title }}" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                {% endif %}
+                
+                <div class="card-body" style="padding: 1.5rem;">
+                    <h2 style="margin-top: 0; font-size: 1.5rem;">{{ coffee.title }}</h2>
+                    <p style="color: #666; font-size: 0.9rem;">
+                        <strong>Strength:</strong> {{ coffee.strength }} <br>
+                        <strong>Caffeine:</strong> {{ coffee.caffeineContent }}
+                    </p>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

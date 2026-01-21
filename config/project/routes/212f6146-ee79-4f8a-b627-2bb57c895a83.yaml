@@ -1,0 +1,6 @@
+siteUid: null
+sortOrder: 1
+template: coffees/index
+uriParts:
+  - coffee
+uriPattern: coffee

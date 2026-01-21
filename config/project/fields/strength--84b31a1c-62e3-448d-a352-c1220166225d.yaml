@@ -1,0 +1,96 @@
+columnSuffix: null
+handle: strength
+instructions: null
+name: Strength
+searchable: false
+settings:
+  customOptions: false
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - '1 - Mild'
+        -
+          - value
+          - 1Mild
+        -
+          - icon
+          - ''
+        -
+          - color
+          - '#d76528'
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - '2 - Medium'
+        -
+          - value
+          - 2Medium
+        -
+          - icon
+          - coffee-bean
+        -
+          - color
+          - '#c95f26'
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - '3 - Strong'
+        -
+          - value
+          - 3Strong
+        -
+          - icon
+          - coffee-pot
+        -
+          - color
+          - '#aa4e1d'
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - '4 - Intese'
+        -
+          - value
+          - 4Intese
+        -
+          - icon
+          - coffee-beans
+        -
+          - color
+          - '#a04b1c'
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - '5 - Rocket Fuel'
+        -
+          - value
+          - 5RocketFuel
+        -
+          - icon
+          - rocket-launch
+        -
+          - color
+          - '#8d4016'
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Dropdown

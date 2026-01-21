@@ -1,0 +1,181 @@
+{# templates/index.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<style>
+    /* --- HERO SECTION --- */
+    .hero {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr; /* Text gets slightly more space */
+        gap: 3rem;
+        align-items: center;
+        padding: 4rem 0;
+        min-height: auto; /* Removed fixed height to prevent gaps */
+    }
+    .hero-content h1 { 
+        font-size: 3.5rem; 
+        line-height: 1.1; 
+        margin-bottom: 1.5rem; 
+        color: var(--color-accent); 
+    }
+    .hero-content p { 
+        font-size: 1.125rem; 
+        margin-bottom: 2rem; 
+        color: #666; 
+        max-width: 90%; 
+    }
+    .hero-image img { 
+        width: 100%; 
+        border-radius: 12px; 
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+    }
+    .btn { 
+        display: inline-block;
+        background-color: var(--color-accent); 
+        color: white; 
+        padding: 14px 32px; 
+        border-radius: 50px; 
+        text-decoration: none; 
+        font-weight: 500; 
+        transition: all 0.2s; 
+    }
+    .btn:hover { background-color: var(--color-primary); transform: translateY(-2px); }
+
+    /* --- NEW: FEATURED COFFEES SECTION (FIXED) --- */
+    .featured-section {
+        padding: 5rem 0;
+        width: 100%; 
+        border-top: 1px solid #eee; /* Clean separator */
+    }
+    
+    .section-header {
+        display: flex;
+        justify-content: flex-start; /* Aligns title to the LEFT */
+        align-items: baseline;
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    .section-header h2 { font-size: 2.5rem; margin: 0; }
+    
+    .view-all-link { 
+        color: var(--color-primary); 
+        text-decoration: none; 
+        font-weight: bold; 
+        border-bottom: 2px solid transparent; 
+        transition: all 0.2s;
+    }
+    .view-all-link:hover { border-bottom-color: var(--color-primary); }
+
+    .coffee-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+    
+    .coffee-card {
+        text-decoration: none;
+        color: inherit;
+        background: #fff; /* White card stands out on cream bg */
+        border-radius: 12px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        border: 1px solid rgba(0,0,0,0.05);
+    }
+    .coffee-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    
+    .card-img { height: 240px; overflow: hidden; position: relative; }
+    .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    
+    .card-body { padding: 1.5rem; }
+    .card-body h3 { margin: 0 0 0.5rem 0; font-size: 1.25rem; }
+    .card-meta { font-size: 0.85rem; color: #888; display: flex; gap: 1rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 500;}
+
+    /* --- GALLERY SECTION --- */
+    .gallery-section { padding: 6rem 0; }
+    .gallery-header { text-align: center; margin-bottom: 3rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .gallery-item img { width: 100%; border-radius: 8px; aspect-ratio: 1/1; object-fit: cover; }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .hero { grid-template-columns: 1fr; text-align: center; gap: 2rem; }
+        .hero-content p { margin-left: auto; margin-right: auto; }
+        .section-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    }
+</style>
+
+{# --- 1. HERO --- #}
+<section class="hero">
+    <div class="hero-content">
+        <h1>{{ entry.title }}</h1>
+        <div class="intro-text">{{ entry.bodyContent }}</div>
+        <a href="{{ url('about') }}" class="btn">Read Our Story</a>
+    </div>
+    <div class="hero-image">
+        {% set image = entry.mainImage.one() %}
+        {% if image %}
+            <img src="{{ image.url }}" alt="{{ image.title }}">
+        {% endif %}
+    </div>
+</section>
+
+{# --- 2. FEATURED COFFEES (Dynamic!) --- #}
+{# Fetch the latest 3 entries from the 'coffees' section #}
+{% set recentCoffees = craft.entries.section('coffees').limit(3).all() %}
+
+{% if recentCoffees|length %}
+<section class="featured-section">
+    <div class="section-header">
+        <div>
+            <h2>Fresh Roasts</h2>
+            <p style="color: #666; margin-top: 0.5rem;">Straight from the roaster to your cup.</p>
+        </div>
+        <a href="{{ url('coffee') }}" class="view-all-link">View Full Menu →</a>
+    </div>
+
+    <div class="coffee-grid">
+        {% for coffee in recentCoffees %}
+            <a href="{{ coffee.url }}" class="coffee-card">
+                <div class="card-img">
+                    {% set cImage = coffee.mainImage.one() %}
+                    {% if cImage %}
+                        <img src="{{ cImage.url }}" alt="{{ coffee.title }}">
+                    {% else %}
+                        {# Fallback gray box if no image #}
+                        <div style="width:100%; height:100%; background:#ddd;"></div>
+                    {% endif %}
+                </div>
+                <div class="card-body">
+                    <h3>{{ coffee.title }}</h3>
+                    <div class="card-meta">
+                        <span>Strength: {{ coffee.strength }}</span>
+                    </div>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+
+{# --- 3. GALLERY --- #}
+{# Check if gallery exists to avoid errors #}
+{% if entry.gallery is defined %}
+    {% set photos = entry.gallery.all() %}
+    {% if photos|length %}
+        <section class="gallery-section">
+            <div class="gallery-header">
+                <h2>Moments of Joy</h2>
+            </div>
+            <div class="gallery-grid">
+                {% for photo in photos %}
+                    <div class="gallery-item">
+                        <img src="{{ photo.url }}" alt="{{ photo.title }}">
+                    </div>
+                {% endfor %}
+            </div>
+        </section>
+    {% endif %}
+{% endif %}
+
+{% endblock %}

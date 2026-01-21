@@ -1,0 +1,33 @@
+{# templates/coffees/_entry.twig #}
+{% extends "_layout" %}
+
+{% block content %}
+<div class="coffee-detail" style="max-width: 800px; margin: 4rem auto;">
+    
+    {# Header Section #}
+    <header style="text-align: center; margin-bottom: 3rem;">
+        <span style="background: var(--color-primary); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px;">
+            {{ entry.strength }}
+        </span>
+        <h1 style="font-size: 4rem; margin: 1rem 0;">{{ entry.title }}</h1>
+        <p style="font-size: 1.2rem; color: #666;">Contains approx. {{ entry.caffeineContent }} of caffeine</p>
+    </header>
+
+    {# Main Image #}
+    {% set image = entry.mainImage.one() %}
+    {% if image %}
+        <img src="{{ image.url }}" alt="{{ entry.title }}" style="width: 100%; height: auto; border-radius: 12px; margin-bottom: 3rem;">
+    {% endif %}
+
+    {# The "How to Make It" Content #}
+    <div class="content-body" style="font-size: 1.125rem; line-height: 1.8;">
+        {{ entry.bodyContent }}
+    </div>
+
+    {# Back Button #}
+    <div style="margin-top: 4rem; border-top: 1px solid #eee; padding-top: 2rem;">
+        <a href="{{ url('coffees') }}" style="color: var(--color-primary); text-decoration: none; font-weight: bold;">← Back to Menu</a>
+    </div>
+
+</div>
+{% endblock %}
